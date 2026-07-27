@@ -1,0 +1,37 @@
+{
+  "status": "SOURCE_LEVEL_REVIEW_COMPLETE_NOT_A_PUBLIC_RELEASE",
+  "uploaded_zip_sha256": "b9328bc63e9b0cc1e0a0c2947da54a60021cf13120c3ac824cbe071f9c0f5343",
+  "source_files_reviewed": 229,
+  "python_syntax_passed": 227,
+  "python_syntax_failed": 0,
+  "shell_files": 2,
+  "files_with_absolute_paths": 182,
+  "absolute_path_hits": 201,
+  "files_with_privacy_keywords": 19,
+  "privacy_keyword_hits": 39,
+  "files_with_literal_pseudonymous_case_keys": 6,
+  "unique_literal_pseudonymous_case_keys": 12,
+  "potential_secret_hits": 0,
+  "classification_counts": {
+    "EXCLUDE_PRIVATE_OR_THIRD_PARTY": 6,
+    "INTERNAL_AUDIT_ONLY": 141,
+    "PUBLIC_CANONICAL": 57,
+    "PUBLIC_SUPPORTING": 25
+  },
+  "action_counts": {
+    "CONSOLIDATE_AND_REFACTOR": 9,
+    "DO_NOT_COPY": 6,
+    "KEEP_OUT_OF_PUBLIC_REPOSITORY": 141,
+    "REFACTOR_BEFORE_PUBLICATION": 71,
+    "REVIEW_AND_REFACTOR": 2
+  },
+  "key_findings": [
+    "All 227 Python source files compile successfully.",
+    "182 of 229 source files contain hard-coded absolute paths and cannot be published as-is.",
+    "The 39 privacy hits are DICOM/report field names or privacy checks; no direct patient-name value was found in the candidate source bundle.",
+    "Twelve literal pseudonymous CASE_<hash> identifiers remain in source fixtures and should be replaced with synthetic identifiers.",
+    "The MedicalNet resnet.py snapshot must not be copied into the public repository until upstream licensing and attribution are resolved.",
+    "The final 3D training implementation is scientifically valid but fragmented across large recovery/controller scripts and requires consolidation.",
+    "No current source file should be pushed directly to GitHub without refactoring and a final secret/privacy scan."
+  ]
+}

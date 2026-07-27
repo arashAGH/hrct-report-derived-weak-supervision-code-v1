@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# macOS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+configs/paths.local.yaml
+*token*
+*secret*
+*.pem
+*.key
+
+# Patient data, reports, DICOM and private mappings
+**/99_private_mapping/**
+**/private_mapping/**
+**/raw_annotations/**
+**/reports/**
+**/dicom/**
+*.dcm
+*.dicom
+*.pdf
+
+# Dataset and scientific artifacts
+data/
+datasets/
+outputs/
+runs/
+logs/
+checkpoints/
+predictions/
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.parquet
+
+# Large archives
+*.zip
+*.tar
+*.tar.gz

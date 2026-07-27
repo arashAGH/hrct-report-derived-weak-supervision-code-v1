@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and dataset release when using this software."
+title: "HRCT Report-Derived Weak Supervision"
+type: software
+authors:
+  - family-names: "Aghaei"
+    given-names: "Arash"
+version: "1.0.0-rc2"
+date-released: "2026-07-27"
+license: "Apache-2.0"
+abstract: "Code for report-derived structured weak supervision and HRCT image-only prediction with corrected 2.5D and 3D models."
+keywords:
+  - "HRCT"
+  - "weak supervision"
+  - "radiology reports"
+  - "medical imaging"
+  - "multiple-instance learning"
+  - "3D convolutional neural network"

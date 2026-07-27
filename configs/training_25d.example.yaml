@@ -1,0 +1,9 @@
+model: efficientnet_b3_attention_mil
+input_mode: hu_triplet
+input_channels: 3
+spatial_size: [384, 384]
+outputs: 17
+loss_policy: 10_masked_bce_plus_7_nnpu
+checkpoint_metric: validation_macro_balanced_accuracy_4
+primary_tiebreak_metric: validation_primary_mean_balanced_accuracy
+test_for_model_selection: false

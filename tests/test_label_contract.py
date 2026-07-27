@@ -1,0 +1,16 @@
+from hrct_public.labels import (
+    TARGET_ORDER_17,
+    EXCLUDED_SCHEMA_TARGETS,
+    CHECKPOINT_TARGETS,
+    MASKED_BCE_TARGETS,
+    NNPU_TARGETS,
+)
+
+assert len(TARGET_ORDER_17) == 17
+assert len(EXCLUDED_SCHEMA_TARGETS) == 2
+assert len(MASKED_BCE_TARGETS) == 10
+assert len(NNPU_TARGETS) == 7
+assert set(MASKED_BCE_TARGETS).isdisjoint(NNPU_TARGETS)
+assert set(MASKED_BCE_TARGETS) | set(NNPU_TARGETS) == set(TARGET_ORDER_17)
+assert set(CHECKPOINT_TARGETS).issubset(TARGET_ORDER_17)
+print("LABEL_CONTRACT_TEST_PASSED")

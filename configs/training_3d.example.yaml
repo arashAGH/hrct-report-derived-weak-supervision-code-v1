@@ -1,0 +1,9 @@
+model: medicalnet_compatible_resnet18_labelwise_attention
+input_channels: 1
+spatial_size: [256, 256]
+subvolume_ranges: [[0, 16], [12, 28], [24, 40], [36, 52], [48, 64]]
+outputs: 17
+loss_policy: 10_masked_bce_plus_7_nnpu
+checkpoint_metric: validation_macro_balanced_accuracy_4
+test_for_model_selection: false
+medicalnet_weights: /path/to/externally_obtained_medicalnet_weights.pth

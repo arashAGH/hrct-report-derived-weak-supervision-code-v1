@@ -1,0 +1,9 @@
+# Copy this file outside version control and adapt paths locally.
+# The release scripts currently read these locations through environment variables.
+HRCT_PROJECT_ROOT: /path/to/project_root
+HRCT_PHASE2_ROOT: /path/to/project_root/phaze2
+HRCT_PHASE3_ROOT: /path/to/project_root/phaze3
+HRCT_PHASE4_ROOT: /path/to/project_root/phaze4
+HRCT_ORIGINAL_SOURCE_ROOT: /path/to/original_paired_hrct_and_reports
+HRCT_REPORT_PDF_DIR: /path/to/deidentified_report_pdfs
+HRCT_REPORT_TEXT_DIR: /path/to/output_report_text

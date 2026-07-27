@@ -1,0 +1,54 @@
+{
+  "schema_labels": 19,
+  "active_outputs": 17,
+  "target_order": [
+    "ground_glass_opacity",
+    "reticulation_or_fibrosis",
+    "parenchymal_abnormality",
+    "airway_abnormality",
+    "attenuation_abnormality",
+    "nodular_abnormality",
+    "pleural_or_mediastinal_abnormality",
+    "extra_pulmonary_report_abnormality",
+    "honeycombing",
+    "consolidation",
+    "bronchiectasis",
+    "emphysema",
+    "nodule_or_mass",
+    "pleural_effusion",
+    "lymphadenopathy",
+    "atelectasis",
+    "mosaic_attenuation"
+  ],
+  "excluded": [
+    "traction_bronchiectasis",
+    "tree_in_bud"
+  ],
+  "masked_bce": [
+    "ground_glass_opacity",
+    "reticulation_or_fibrosis",
+    "parenchymal_abnormality",
+    "honeycombing",
+    "consolidation",
+    "bronchiectasis",
+    "emphysema",
+    "nodule_or_mass",
+    "pleural_effusion",
+    "atelectasis"
+  ],
+  "nnpu": [
+    "airway_abnormality",
+    "attenuation_abnormality",
+    "nodular_abnormality",
+    "pleural_or_mediastinal_abnormality",
+    "extra_pulmonary_report_abnormality",
+    "lymphadenopathy",
+    "mosaic_attenuation"
+  ],
+  "checkpoint_targets": [
+    "ground_glass_opacity",
+    "reticulation_or_fibrosis",
+    "parenchymal_abnormality",
+    "bronchiectasis"
+  ]
+}
