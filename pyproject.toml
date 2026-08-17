@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hrct-report-derived-weak-supervision"
-version = "1.0.0rc2"
+version = "1.1.0rc1"
 description = "Report-derived structured weak supervision and HRCT image-only prediction with corrected 2.5D and 3D models."
 readme = "README.md"
 license = {file = "LICENSE"}

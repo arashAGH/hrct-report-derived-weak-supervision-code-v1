@@ -50,3 +50,6 @@ predictions/
 *.zip
 *.tar
 *.tar.gz
+build/
+dist/
+*.egg-info/

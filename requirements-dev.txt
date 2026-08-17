@@ -1,1 +1,4 @@
-wheel
+pytest>=8,<9
+build>=1.2
+setuptools>=68
+wheel>=0.43

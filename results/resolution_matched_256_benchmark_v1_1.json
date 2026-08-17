@@ -1,0 +1,42 @@
+{
+  "version": "resolution_matched_256_benchmark_v1_1",
+  "status": "LOCKED_AGGREGATE_RESULTS",
+  "test_cases": 301,
+  "comparison_scope": "In-plane resolution-matched comparison of complete 2.5D and 3D configurations. Backbone, pretraining, and volumetric representation are not equated.",
+  "2.5d_256": {
+    "primary_mean_bacc": 0.8698979687350819,
+    "macro4_bacc": 0.8664121230279913,
+    "macro4_auroc": 0.9343324787127578,
+    "macro4_auprc": 0.9290601707820021
+  },
+  "3d_256": {
+    "primary_mean_bacc": 0.6068313459165966,
+    "macro4_bacc": 0.6034391508002674,
+    "macro4_auroc": 0.6476682309972467,
+    "macro4_auprc": 0.5764285384295692
+  },
+  "paired_b1_minus_3d": {
+    "primary_bacc_difference": 0.26306662281848525,
+    "primary_bacc_ci95": [
+      0.20115612399193555,
+      0.32728688853836124
+    ],
+    "macro4_bacc_difference": 0.26297297222772387,
+    "macro4_bacc_ci95": [
+      0.19136048473059006,
+      0.3326882549300176
+    ],
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 42017
+  },
+  "mcnemar_holm": {
+    "confirmatory_targets": 4,
+    "holm_significant_targets": 4
+  },
+  "safety": {
+    "case_level_predictions_in_repository": false,
+    "test_labels_in_repository": false,
+    "checkpoints_in_repository": false,
+    "private_paths_in_repository": false
+  }
+}

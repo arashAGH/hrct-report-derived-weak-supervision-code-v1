@@ -104,3 +104,36 @@ their final bibliographic records are available.
 Copyright 2026 Arash Aghaei.
 
 Licensed under the Apache License, Version 2.0. See `LICENSE`.
+
+<!-- RESOLUTION_MATCHED_256_UPDATE_BEGIN -->
+
+## Resolution-matched 2.5D–3D benchmark
+
+An additional three-slice 2.5D configuration was evaluated at 256 × 256 to
+match the in-plane resolution of the selected MedicalNet 3D configuration.
+This removes the original 384-versus-256 in-plane resolution mismatch while
+retaining the fixed cohort, target definitions, validation-derived thresholds,
+and locked internal-test protocol.
+
+| Metric | 2.5D, 256 × 256 | 3D, 256 × 256 |
+|---|---:|---:|
+| Primary mean balanced accuracy | 0.869898 | 0.606831 |
+| Four-target macro balanced accuracy | 0.866412 | 0.603439 |
+| Four-target macro AUROC | 0.934332 | 0.647668 |
+| Four-target macro AUPRC | 0.929060 | 0.576429 |
+
+The paired four-target macro balanced-accuracy difference was 0.262973 with a
+95% paired bootstrap confidence interval from 0.191360 to 0.332688. All four
+confirmatory McNemar comparisons remained significant after Holm adjustment.
+
+This is an in-plane resolution-matched comparison of complete configurations,
+not an experiment that isolates 2.5D versus 3D dimensionality. Backbone,
+pretraining source, and volumetric representation remain different.
+
+See [the benchmark documentation](docs/RESOLUTION_MATCHED_BENCHMARK.md) and the
+aggregate locked result in
+`results/resolution_matched_256_benchmark_v1_1.json`.
+
+Repository: https://github.com/arashAGH/hrct-report-derived-weak-supervision-code-v1
+
+<!-- RESOLUTION_MATCHED_256_UPDATE_END -->

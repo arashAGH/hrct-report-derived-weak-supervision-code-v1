@@ -1,0 +1,31 @@
+# Resolution-matched 2.5D benchmark configuration
+model:
+  architecture: efficientnet_b3
+  aggregation: gated_attention_mil
+  slices_per_instance: 3
+  input_height: 256
+  input_width: 256
+  outputs: 17
+  pretrained: imagenet
+
+data:
+  hu_clip_min: -1000
+  hu_clip_max: 400
+  max_instances_per_study: 32
+  patient_disjoint_split: true
+
+training:
+  seed: 42017
+  supervision_policy: canonical_17_active
+  checkpoint_selection_partition: validation
+  test_used_for_training_or_selection: false
+
+evaluation:
+  internal_test_cases: 301
+  thresholds_source: validation
+  paired_case_level_bootstrap_replicates: 2000
+  confirmatory_targets:
+    - ground_glass_opacity
+    - reticulation_or_fibrosis
+    - parenchymal_abnormality
+    - bronchiectasis

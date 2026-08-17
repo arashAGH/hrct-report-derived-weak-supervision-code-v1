@@ -1,15 +1,25 @@
 {
-  "version": "hrct_report_derived_weak_supervision_code_v1_0_0_rc2_private",
-  "status": "PASSED_PRIVATE_GITHUB_RELEASE_CANDIDATE_AUDIT_AWAITING_PRIVATE_REPOSITORY_INITIALIZATION",
+  "version": "hrct_report_derived_weak_supervision_code_v1_1_0_rc1_private",
+  "status": "PRIVATE_GITHUB_RESOLUTION_MATCHED_256_UPDATE_CANDIDATE",
+  "baseline": {
+    "git_commit": "efff8b9628dd129bc88c8a93424eb5deca215228",
+    "git_tag": "v1.0.0-rc2"
+  },
+  "repository": {
+    "git_initialized": true,
+    "repository_url": "https://github.com/arashAGH/hrct-report-derived-weak-supervision-code-v1",
+    "development_branch": "method/resolution-matched-256-v1",
+    "intended_visibility": "private_until_release_approval"
+  },
   "source_candidate_zip_sha256": "b9328bc63e9b0cc1e0a0c2947da54a60021cf13120c3ac824cbe071f9c0f5343",
   "source_review_zip_sha256": "88c77bbac4e4678e241ce6128fb3b15c157ec01a9f2942db849b8fb4febd50b9",
-  "selected_source_files": 87,
-  "public_canonical": 55,
-  "public_supporting": 32,
+  "selected_source_files": 91,
+  "public_canonical": 57,
+  "public_supporting": 34,
   "excluded_source_files": 142,
   "synthetic_case_keys_replaced": 6,
-  "python_files_compiled": 92,
-  "shell_files_validated": 1,
+  "python_files_compiled": 95,
+  "shell_files_validated": 3,
   "hardcoded_private_paths_remaining": 0,
   "secret_like_values_remaining": 0,
   "patient_data_files_included": 0,
@@ -17,7 +27,7 @@
   "report_files_included": 0,
   "checkpoints_included": 0,
   "medicalnet_source_or_weights_included": 0,
-  "git_initialized": false,
+  "git_initialized": true,
   "files": [
     {
       "relative_path": ".env.example",
@@ -31,13 +41,13 @@
     },
     {
       "relative_path": ".gitignore",
-      "sha256": "e8d9674e139339d4d0be89431005ac9b355e4625c198741b65938807831db5d2",
-      "bytes": 583
+      "sha256": "de5646a01d3ab92ee1193834629d1e8df78aaa8d47aeab97e37f845b29fbc18c",
+      "bytes": 608
     },
     {
       "relative_path": "CITATION.cff",
-      "sha256": "4b3ab2dabcdaa699102679229395b475732ce9e8880ef27bd0673da3be1028a6",
-      "bytes": 598
+      "sha256": "f0852e6392aea162b1290c3bc0ca577b25a435cd9489e9696b667157796012aa",
+      "bytes": 691
     },
     {
       "relative_path": "CONTRIBUTING.md",
@@ -51,8 +61,8 @@
     },
     {
       "relative_path": "README.md",
-      "sha256": "975a37b596d4cd00a01171c28ff94eeda3743cfa50cdd405ae9fc6000bc1cad1",
-      "bytes": 3725
+      "sha256": "7e62fbb365bd538849590c08ca4072041d661de791aac16a4dd769e09a949aa6",
+      "bytes": 5184
     },
     {
       "relative_path": "RELEASE_CHECKLIST.md",
@@ -66,8 +76,8 @@
     },
     {
       "relative_path": "STATUS.md",
-      "sha256": "d10ef858c82832b7acfc480cad98f35f63eb2196c852b15230afc6ba43d145cd",
-      "bytes": 1379
+      "sha256": "837587a5629206235f8faedc879de9b89b557a4be52699eba21557ac0d86097a",
+      "bytes": 2382
     },
     {
       "relative_path": "THIRD_PARTY_NOTICES.md",
@@ -90,6 +100,11 @@
       "bytes": 309
     },
     {
+      "relative_path": "configs/training_25d_256.example.yaml",
+      "sha256": "dedd108c4e25d380314b90b68d84238abb9b4554708ee16d0320c2b3a89009df",
+      "bytes": 742
+    },
+    {
       "relative_path": "configs/training_3d.example.yaml",
       "sha256": "e3f4951f2d3803419b0bd1d11b7b0a46874d0c0bf9ab4b98d9ad2bf5a0ac081d",
       "bytes": 380
@@ -106,13 +121,13 @@
     },
     {
       "relative_path": "docs/MODEL_25D.md",
-      "sha256": "33bbc99faf0e3fe53dd6b36ea2073eea0eac533cf64835aab021973f1371c604",
-      "bytes": 308
+      "sha256": "529fa183be677112115493ed1c835a6b299157c4e12c3af566c0b395c0b6c319",
+      "bytes": 943
     },
     {
       "relative_path": "docs/MODEL_3D.md",
-      "sha256": "f4d1271df0f98197a9ceffbfec9c2d1392568f7fabf8e3fa30e81280ba28f73b",
-      "bytes": 331
+      "sha256": "6a2860c583f2a12adf340fa9542272751ab61eab11dde31cbfcd6459b99dbcf7",
+      "bytes": 724
     },
     {
       "relative_path": "docs/PRIVACY_AND_RELEASE.md",
@@ -121,8 +136,13 @@
     },
     {
       "relative_path": "docs/REPRODUCIBILITY.md",
-      "sha256": "d9426b6bf34ed429c0cd8597976c89ecf7906bc29c9ed55d046b67bdb25f0441",
-      "bytes": 890
+      "sha256": "e61b070b10807064e0304523262efdf5e808824073ea905e27d394379759b073",
+      "bytes": 1906
+    },
+    {
+      "relative_path": "docs/RESOLUTION_MATCHED_BENCHMARK.md",
+      "sha256": "5986e67cb6480c6d03d3331219f3ef0ca8b17a52dc2f13509314eb987f6b46f3",
+      "bytes": 2347
     },
     {
       "relative_path": "environment.yml",
@@ -141,8 +161,8 @@
     },
     {
       "relative_path": "provenance/source_map.csv",
-      "sha256": "a6ba7282bc686b2ab27c43ade00e05d891b49e4218c404674d0efc2b0f43e88c",
-      "bytes": 38125
+      "sha256": "8a90a25db9dffbbeefc052c449af01b3200e213b5e388e8882abdacb208d6111",
+      "bytes": 39684
     },
     {
       "relative_path": "provenance/source_review_summary_v1.json",
@@ -156,18 +176,23 @@
     },
     {
       "relative_path": "pyproject.toml",
-      "sha256": "c7f0d77db74ba7d9c7f54d54230dd55bb9c29b14172c1c3e40946f66592a703f",
+      "sha256": "b3018019de08b31a5caa6d4f35276bbcf13851aaa8a386fe54305aaa1ee34b99",
       "bytes": 1179
     },
     {
       "relative_path": "requirements-dev.txt",
-      "sha256": "1f148121b804b2d30f7b87856b0840eba32af90607328a5756802771f8dbff57",
-      "bytes": 6
+      "sha256": "888d2e2930d3cbf0acb0f8707978c398d8b251874cb0c12e90ad321bcca6ce95",
+      "bytes": 51
     },
     {
       "relative_path": "requirements.txt",
       "sha256": "1b67150eef8cc675197256ac3d519435f43e991d20b6ddabd796d621673f14fb",
       "bytes": 147
+    },
+    {
+      "relative_path": "results/resolution_matched_256_benchmark_v1_1.json",
+      "sha256": "5abf9746d4c672af41c6702e49efe38ae24864ac674d00bc728ebf9e19f7902c",
+      "bytes": 1307
     },
     {
       "relative_path": "scripts/analysis/phase4_build_locked_paired_25d_vs_3d_manuscript_integration_v1.py",
@@ -183,6 +208,11 @@
       "relative_path": "scripts/analysis/phase4_extract_locked_paired_25d_vs_3d_manuscript_results_v1.py",
       "sha256": "c98e9348d64a34fd3e1212a95cada8333d7bf32ad86a43039fd40cbd7fbd240c",
       "bytes": 78419
+    },
+    {
+      "relative_path": "scripts/analysis/phase6c_resolution_matched_256_vs_3d_256_test_comparison_v1_1.sh",
+      "sha256": "7e473dc6893549fce440b6d3763c78ce076325cbe6849612c45862d1fc6ef8e0",
+      "bytes": 51166
     },
     {
       "relative_path": "scripts/data_preparation/pdf_to_txt.py",
@@ -340,6 +370,11 @@
       "bytes": 24856
     },
     {
+      "relative_path": "scripts/evaluation/25d/phase6b_resolution_matched_256_locked_test_inference_v1.sh",
+      "sha256": "f0d77b6dac6da2030d05b25f904eb638a2d9b3c630252d0070132cba2a3ebe2e",
+      "bytes": 35410
+    },
+    {
       "relative_path": "scripts/evaluation/3d/phase4_evaluate_locked_canonical_3d_medicalnet_test_predictions_17active_v1_2.py",
       "sha256": "4d7321f1fd699dbc8e36a2377901eb3983acce942d81276919da3d592c000e5c",
       "bytes": 88344
@@ -403,6 +438,16 @@
       "relative_path": "scripts/modeling_25d/phase4_train_paired_end_to_end_hu_vs_humask_v1.py",
       "sha256": "4f303c08f0462e1753f5cea2706451c24602ac71b035bc5ae943c6016f509bcc",
       "bytes": 111928
+    },
+    {
+      "relative_path": "scripts/modeling_25d/resolution_matched_256_models_v1_2.py",
+      "sha256": "5c433500d3991289b1e52c4874c37cdd29ffd6c0ea972b0c1bc5c0575b827783",
+      "bytes": 18458
+    },
+    {
+      "relative_path": "scripts/modeling_25d/resolution_matched_256_trainer_v1_4.py",
+      "sha256": "c1fc639a3f2b8704cfa6d0f937084793d4c28b287d37e15dcd7062445b737579",
+      "bytes": 111644
     },
     {
       "relative_path": "scripts/modeling_3d/extension_to20_dependency_v2.py",
@@ -633,22 +678,58 @@
       "relative_path": "tests/test_repository_safety.py",
       "sha256": "54f7f58c2dfc72d1d8b96adf6e77017fc57c0c7583f51e236f01c34c9bf1862a",
       "bytes": 3340
+    },
+    {
+      "relative_path": "tests/test_resolution_matched_256_contract.py",
+      "sha256": "113b6eaf236a4968cfc5996a85c6e24c4c67d46b82a3c4b7c399887429f3612e",
+      "bytes": 1781
     }
   ],
+  "manifest_inventory_policy": "RELEASE_MANIFEST.json and SHA256SUMS.txt excluded from manifest file list to avoid self-reference",
   "workflow_strings_sanitized": 4,
   "external_tool_reference_hits_remaining": 0,
   "conversational_comment_docstring_hits_remaining": 0,
   "missing_python_source_references": 0,
   "runtime_recovery_controllers_removed": 2,
   "required_public_dependencies_added": 7,
-  "software_version": "1.0.0-rc2",
-  "release_date": "2026-07-27",
+  "software_version": "1.1.0-rc1",
+  "release_date": "2026-08-18",
   "license": "Apache-2.0",
   "release_authorization_confirmed": true,
   "intended_initial_repository_visibility": "private",
   "runtime_audit_v1_4_zip_sha256": "74c59297435f7f84cba4d8c842634d0cc7984a995d1579a2a7981d62ca6be2b6",
   "package_build_status": "PASSED",
   "package_import_status": "PASSED",
-  "repository_tests_passed": 3,
-  "generative_tool_reference_hits_remaining": 0
+  "repository_tests_passed": 4,
+  "generative_tool_reference_hits_remaining": 0,
+  "resolution_matched_256_benchmark": {
+    "status": "LOCKED",
+    "test_cases": 301,
+    "b1_256_macro4_bacc": 0.8664121230279913,
+    "medicalnet_3d_256_macro4_bacc": 0.6034391508002674,
+    "macro4_bacc_difference": 0.26297297222772387,
+    "macro4_bacc_ci95": [
+      0.19136048473059006,
+      0.3326882549300176
+    ],
+    "holm_significant_targets": 4,
+    "case_level_predictions_in_repository": false
+  },
+  "generated_build_artifacts_included": 0,
+  "generated_build_artifact_policy": "build/, dist/, and *.egg-info are excluded from the release tree and checksums",
+  "repository_test_contract": {
+    "semantics": "number_of_repository_test_files_passed",
+    "legacy_direct_test_files_passed": 3,
+    "pytest_test_files_passed": 1,
+    "pytest_test_functions_passed": 2,
+    "total_repository_test_files_passed": 4,
+    "legacy_direct_test_files": [
+      "tests/test_label_contract.py",
+      "tests/test_paths.py",
+      "tests/test_repository_safety.py"
+    ],
+    "pytest_test_files": [
+      "tests/test_resolution_matched_256_contract.py"
+    ]
+  }
 }
