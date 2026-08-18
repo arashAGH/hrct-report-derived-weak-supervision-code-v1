@@ -5,13 +5,9 @@ of HRCT findings using corrected 2.5D and 3D modeling pipelines.
 
 ## Repository status
 
-**Private pre-publication release candidate.**
+**Private pre-publication release candidate. Current code release candidate: `v1.1.0-rc2`.**
 
-The software release has been authorized and the repository has passed the
-locked local build, import, test, configuration, reference, CLI, privacy, and
-path-portability audits. The repository is intentionally kept private before
-manuscript submission. After submission, the same audited repository can be
-made public without replacing its scientific source files.
+The repository has passed the locked local build, import, test, configuration, reference, privacy, provenance, and path-portability audits. It is intentionally kept private during the pre-submission stage. Public release can proceed after final release approval without replacing the validated scientific source files.
 
 This repository is licensed under the Apache License 2.0.
 
@@ -20,14 +16,12 @@ This repository is licensed under the Apache License 2.0.
 - 19-label report schema.
 - 17 active model outputs.
 - 10 Masked-BCE targets and 7 nnPU targets.
-- `traction_bronchiectasis` and `tree_in_bud` excluded because of insufficient
-  positive support.
-- Reports generate training supervision only; report text is not used at
-  validation, test, or inference.
-- Final image-only branches:
-  - 2.5D EfficientNet-B3 with gated attention multiple-instance learning.
-  - MedicalNet-compatible 3D ResNet-18 with five overlapping 16-slice
-    subvolumes and label-wise attention.
+- `traction_bronchiectasis` and `tree_in_bud` excluded because of insufficient positive support.
+- Reports are used only to derive structured supervision and evaluation labels; raw report text is never provided to the image models during training, validation, internal testing, or inference.
+- Final image-only configurations:
+  - Canonical three-slice 2.5D EfficientNet-B3 with gated-attention multiple-instance learning at 384 × 384.
+  - Resolution-matched three-slice 2.5D EfficientNet-B3 configuration at 256 × 256.
+  - MedicalNet-compatible 3D ResNet-18 at 256 × 256 with five overlapping 16-slice subvolumes and label-wise attention.
 
 ## Included
 
@@ -75,11 +69,16 @@ See `docs/DATA_CONTRACT.md`, `docs/REPRODUCIBILITY.md`, and
 python tests/test_label_contract.py
 python tests/test_paths.py
 python tests/test_repository_safety.py
+python -m pytest -q tests/test_resolution_matched_256_contract.py
 ```
 
-The locked local runtime audit additionally verifies an isolated wheel build,
-temporary installation, package imports, example configurations, internal and
-external source references, and CLI `--help` behavior.
+For development and release verification, install the additional test and build dependencies with:
+
+```bash
+pip install -r requirements-dev.txt
+```
+
+The locked local runtime audit additionally verifies an isolated wheel build, temporary installation, package imports, example configurations, internal and external source references, and CLI `--help` behavior.
 
 ## MedicalNet dependency
 
@@ -109,11 +108,7 @@ Licensed under the Apache License, Version 2.0. See `LICENSE`.
 
 ## Resolution-matched 2.5D–3D benchmark
 
-An additional three-slice 2.5D configuration was evaluated at 256 × 256 to
-match the in-plane resolution of the selected MedicalNet 3D configuration.
-This removes the original 384-versus-256 in-plane resolution mismatch while
-retaining the fixed cohort, target definitions, validation-derived thresholds,
-and locked internal-test protocol.
+As a resolution-matched sensitivity analysis, an additional three-slice 2.5D configuration was evaluated at 256 × 256 to address the original in-plane resolution mismatch with the selected MedicalNet 3D configuration. The analysis used the same fixed cohort and 301-study internal-test partition, with thresholds selected on validation data.
 
 | Metric | 2.5D, 256 × 256 | 3D, 256 × 256 |
 |---|---:|---:|
@@ -122,18 +117,10 @@ and locked internal-test protocol.
 | Four-target macro AUROC | 0.934332 | 0.647668 |
 | Four-target macro AUPRC | 0.929060 | 0.576429 |
 
-The paired four-target macro balanced-accuracy difference was 0.262973 with a
-95% paired bootstrap confidence interval from 0.191360 to 0.332688. All four
-confirmatory McNemar comparisons remained significant after Holm adjustment.
+The paired four-target macro balanced-accuracy difference was 0.262973, with a 95% paired bootstrap confidence interval from 0.191360 to 0.332688. McNemar comparisons for all four prespecified confirmatory targets remained significant after Holm adjustment.
 
-This is an in-plane resolution-matched comparison of complete configurations,
-not an experiment that isolates 2.5D versus 3D dimensionality. Backbone,
-pretraining source, and volumetric representation remain different.
+This is an in-plane resolution-matched comparison of complete configurations, not an experiment that isolates 2.5D versus 3D dimensionality. Backbone, pretraining source, and volumetric representation remain different.
 
-See [the benchmark documentation](docs/RESOLUTION_MATCHED_BENCHMARK.md) and the
-aggregate locked result in
-`results/resolution_matched_256_benchmark_v1_1.json`.
+See [the benchmark documentation](docs/RESOLUTION_MATCHED_BENCHMARK.md) and the aggregate locked result in `results/resolution_matched_256_benchmark_v1_1.json`.
 
 Repository: https://github.com/arashAGH/hrct-report-derived-weak-supervision-code-v1
-
-<!-- RESOLUTION_MATCHED_256_UPDATE_END -->

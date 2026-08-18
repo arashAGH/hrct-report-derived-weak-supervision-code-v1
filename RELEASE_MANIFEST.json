@@ -1,6 +1,6 @@
 {
-  "version": "hrct_report_derived_weak_supervision_code_v1_1_0_rc1_private",
-  "status": "PRIVATE_GITHUB_RESOLUTION_MATCHED_256_UPDATE_CANDIDATE",
+  "version": "hrct_report_derived_weak_supervision_code_v1_1_0_rc2_private",
+  "status": "PRIVATE_GITHUB_RELEASE_CANDIDATE_V1_1_0_RC2",
   "baseline": {
     "git_commit": "efff8b9628dd129bc88c8a93424eb5deca215228",
     "git_tag": "v1.0.0-rc2"
@@ -9,7 +9,9 @@
     "git_initialized": true,
     "repository_url": "https://github.com/arashAGH/hrct-report-derived-weak-supervision-code-v1",
     "development_branch": "method/resolution-matched-256-v1",
-    "intended_visibility": "private_until_release_approval"
+    "intended_visibility": "private_until_release_approval",
+    "release_branch": "main",
+    "release_tag": "v1.1.0-rc2"
   },
   "source_candidate_zip_sha256": "b9328bc63e9b0cc1e0a0c2947da54a60021cf13120c3ac824cbe071f9c0f5343",
   "source_review_zip_sha256": "88c77bbac4e4678e241ce6128fb3b15c157ec01a9f2942db849b8fb4febd50b9",
@@ -46,7 +48,7 @@
     },
     {
       "relative_path": "CITATION.cff",
-      "sha256": "f0852e6392aea162b1290c3bc0ca577b25a435cd9489e9696b667157796012aa",
+      "sha256": "b56fcb72ee62c1cc9062a3acb917cfc374425c505fefe5e5003f7c8ce58573bc",
       "bytes": 691
     },
     {
@@ -61,8 +63,8 @@
     },
     {
       "relative_path": "README.md",
-      "sha256": "7e62fbb365bd538849590c08ca4072041d661de791aac16a4dd769e09a949aa6",
-      "bytes": 5184
+      "sha256": "cb8b0e10d48f88382f0f505b3ba7c6eaf09e46ae3ec8292b07ea8d9b7b6f7ff4",
+      "bytes": 5606
     },
     {
       "relative_path": "RELEASE_CHECKLIST.md",
@@ -76,8 +78,8 @@
     },
     {
       "relative_path": "STATUS.md",
-      "sha256": "837587a5629206235f8faedc879de9b89b557a4be52699eba21557ac0d86097a",
-      "bytes": 2382
+      "sha256": "9d71f6d388ffebae4476c795a89e076a0dde97180eab8fd287848b3a16d5ac80",
+      "bytes": 2401
     },
     {
       "relative_path": "THIRD_PARTY_NOTICES.md",
@@ -176,7 +178,7 @@
     },
     {
       "relative_path": "pyproject.toml",
-      "sha256": "b3018019de08b31a5caa6d4f35276bbcf13851aaa8a386fe54305aaa1ee34b99",
+      "sha256": "847e3e58bd5fa69bd779815d0351c584fdad13a57e6f87e9abd9bc79ebef9035",
       "bytes": 1179
     },
     {
@@ -692,7 +694,7 @@
   "missing_python_source_references": 0,
   "runtime_recovery_controllers_removed": 2,
   "required_public_dependencies_added": 7,
-  "software_version": "1.1.0-rc1",
+  "software_version": "1.1.0-rc2",
   "release_date": "2026-08-18",
   "license": "Apache-2.0",
   "release_authorization_confirmed": true,
