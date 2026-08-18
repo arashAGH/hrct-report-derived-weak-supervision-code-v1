@@ -5,7 +5,7 @@ of HRCT findings using corrected 2.5D and 3D modeling pipelines.
 
 ## Repository status
 
-**Private pre-publication release candidate. Current code release candidate: `v1.1.0-rc2`.**
+**Private pre-publication release candidate. Current code release candidate: `v1.1.0-rc3`.**
 
 The repository has passed the locked local build, import, test, configuration, reference, privacy, provenance, and path-portability audits. It is intentionally kept private during the pre-submission stage. Public release can proceed after final release approval without replacing the validated scientific source files.
 
@@ -108,19 +108,19 @@ Licensed under the Apache License, Version 2.0. See `LICENSE`.
 
 ## Resolution-matched 2.5D–3D benchmark
 
-As a resolution-matched sensitivity analysis, an additional three-slice 2.5D configuration was evaluated at 256 × 256 to address the original in-plane resolution mismatch with the selected MedicalNet 3D configuration. The analysis used the same fixed cohort and 301-study internal-test partition, with thresholds selected on validation data.
+The canonical three-slice 2.5D configuration used 384 × 384 inputs. To assess whether the previously observed configuration-level performance difference could be explained by unequal in-plane resolution, an additional three-slice 2.5D configuration was evaluated at 256 × 256, matching the in-plane resolution of the selected MedicalNet 3D configuration. The resolution-matched sensitivity analysis used the same fixed cohort and 301-study internal-test partition, with thresholds selected on validation data.
 
-| Metric | 2.5D, 256 × 256 | 3D, 256 × 256 |
-|---|---:|---:|
-| Primary mean balanced accuracy | 0.869898 | 0.606831 |
-| Four-target macro balanced accuracy | 0.866412 | 0.603439 |
-| Four-target macro AUROC | 0.934332 | 0.647668 |
-| Four-target macro AUPRC | 0.929060 | 0.576429 |
+| Metric | Canonical 2.5D, 384 × 384 | Resolution-matched 2.5D, 256 × 256 | 3D, 256 × 256 |
+|---|---:|---:|---:|
+| Primary mean balanced accuracy | 0.871994 | 0.869898 | 0.606831 |
+| Four-target macro balanced accuracy | 0.872000 | 0.866412 | 0.603439 |
+| Four-target macro AUROC | 0.939136 | 0.934332 | 0.647668 |
+| Four-target macro AUPRC | 0.931260 | 0.929060 | 0.576429 |
 
-The paired four-target macro balanced-accuracy difference was 0.262973, with a 95% paired bootstrap confidence interval from 0.191360 to 0.332688. McNemar comparisons for all four prespecified confirmatory targets remained significant after Holm adjustment.
+The canonical 384 × 384 column is included for context. The formal resolution-matched sensitivity comparison is between the 256 × 256 2.5D and 3D configurations. For that comparison, the paired primary mean balanced-accuracy difference was 0.263067, with a 95% paired bootstrap confidence interval from 0.201156 to 0.327287. The paired four-target macro balanced-accuracy difference was 0.262973, with a 95% paired bootstrap confidence interval from 0.191360 to 0.332688. McNemar comparisons for all four prespecified confirmatory targets remained significant after Holm adjustment.
 
-This is an in-plane resolution-matched comparison of complete configurations, not an experiment that isolates 2.5D versus 3D dimensionality. Backbone, pretraining source, and volumetric representation remain different.
+The similar performance of the canonical 384 × 384 and resolution-matched 256 × 256 2.5D configurations shows that the large observed configuration-level gap relative to the selected 3D benchmark persists after matching in-plane resolution. This comparison does not isolate an inherent advantage of 2.5D over 3D modeling because backbone architecture, pretraining source, and volumetric representation remain different.
 
-See [the benchmark documentation](docs/RESOLUTION_MATCHED_BENCHMARK.md) and the aggregate locked result in `results/resolution_matched_256_benchmark_v1_1.json`.
+See [the benchmark documentation](docs/RESOLUTION_MATCHED_BENCHMARK.md) and the aggregate locked 256 × 256 comparison result in `results/resolution_matched_256_benchmark_v1_1.json`.
 
 Repository: https://github.com/arashAGH/hrct-report-derived-weak-supervision-code-v1

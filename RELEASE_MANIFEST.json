@@ -1,6 +1,6 @@
 {
-  "version": "hrct_report_derived_weak_supervision_code_v1_1_0_rc2_private",
-  "status": "PRIVATE_GITHUB_RELEASE_CANDIDATE_V1_1_0_RC2",
+  "version": "hrct_report_derived_weak_supervision_code_v1_1_0_rc3_private",
+  "status": "PRIVATE_GITHUB_RELEASE_CANDIDATE_V1_1_0_RC3",
   "baseline": {
     "git_commit": "efff8b9628dd129bc88c8a93424eb5deca215228",
     "git_tag": "v1.0.0-rc2"
@@ -11,7 +11,7 @@
     "development_branch": "method/resolution-matched-256-v1",
     "intended_visibility": "private_until_release_approval",
     "release_branch": "main",
-    "release_tag": "v1.1.0-rc2"
+    "release_tag": "v1.1.0-rc3"
   },
   "source_candidate_zip_sha256": "b9328bc63e9b0cc1e0a0c2947da54a60021cf13120c3ac824cbe071f9c0f5343",
   "source_review_zip_sha256": "88c77bbac4e4678e241ce6128fb3b15c157ec01a9f2942db849b8fb4febd50b9",
@@ -48,7 +48,7 @@
     },
     {
       "relative_path": "CITATION.cff",
-      "sha256": "b56fcb72ee62c1cc9062a3acb917cfc374425c505fefe5e5003f7c8ce58573bc",
+      "sha256": "8751f29c567c9de17bdca0c9bca3adef91f65272e131607892f0b84c4ba4c594",
       "bytes": 691
     },
     {
@@ -63,8 +63,8 @@
     },
     {
       "relative_path": "README.md",
-      "sha256": "cb8b0e10d48f88382f0f505b3ba7c6eaf09e46ae3ec8292b07ea8d9b7b6f7ff4",
-      "bytes": 5606
+      "sha256": "6621fad9d142bed458c9bdf4fe9d89538c4e40b62aba3b65f30173fb433c09e0",
+      "bytes": 6424
     },
     {
       "relative_path": "RELEASE_CHECKLIST.md",
@@ -78,7 +78,7 @@
     },
     {
       "relative_path": "STATUS.md",
-      "sha256": "9d71f6d388ffebae4476c795a89e076a0dde97180eab8fd287848b3a16d5ac80",
+      "sha256": "b2276e0b1ec42775489d887ecf6ba77785ecc8631d919d4f2518ca835abcd35f",
       "bytes": 2401
     },
     {
@@ -143,8 +143,8 @@
     },
     {
       "relative_path": "docs/RESOLUTION_MATCHED_BENCHMARK.md",
-      "sha256": "5986e67cb6480c6d03d3331219f3ef0ca8b17a52dc2f13509314eb987f6b46f3",
-      "bytes": 2347
+      "sha256": "c1776721019756f9a53263aa57433bc8a7794cc1fcbaecb550c58645af0b2ffc",
+      "bytes": 4160
     },
     {
       "relative_path": "environment.yml",
@@ -178,7 +178,7 @@
     },
     {
       "relative_path": "pyproject.toml",
-      "sha256": "847e3e58bd5fa69bd779815d0351c584fdad13a57e6f87e9abd9bc79ebef9035",
+      "sha256": "bf73003c3cd15b0ad5420dd11e30f981068f190045c25acc5e912aa343f722ef",
       "bytes": 1179
     },
     {
@@ -683,8 +683,8 @@
     },
     {
       "relative_path": "tests/test_resolution_matched_256_contract.py",
-      "sha256": "113b6eaf236a4968cfc5996a85c6e24c4c67d46b82a3c4b7c399887429f3612e",
-      "bytes": 1781
+      "sha256": "3f49b802aaf72f546ed82cd0f17f7118f4c9b1a717d02ab9f8af0aabe4b53927",
+      "bytes": 3412
     }
   ],
   "manifest_inventory_policy": "RELEASE_MANIFEST.json and SHA256SUMS.txt excluded from manifest file list to avoid self-reference",
@@ -694,7 +694,7 @@
   "missing_python_source_references": 0,
   "runtime_recovery_controllers_removed": 2,
   "required_public_dependencies_added": 7,
-  "software_version": "1.1.0-rc2",
+  "software_version": "1.1.0-rc3",
   "release_date": "2026-08-18",
   "license": "Apache-2.0",
   "release_authorization_confirmed": true,
@@ -723,7 +723,7 @@
     "semantics": "number_of_repository_test_files_passed",
     "legacy_direct_test_files_passed": 3,
     "pytest_test_files_passed": 1,
-    "pytest_test_functions_passed": 2,
+    "pytest_test_functions_passed": 3,
     "total_repository_test_files_passed": 4,
     "legacy_direct_test_files": [
       "tests/test_label_contract.py",

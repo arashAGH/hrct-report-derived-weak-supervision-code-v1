@@ -44,4 +44,4 @@
 - 95% paired bootstrap confidence interval: 0.191360 to 0.332688.
 - Holm-adjusted McNemar significance retained for all four confirmatory targets.
 - No patient-level predictions, labels, checkpoints, or private linkage files are added to this repository.
-- The resolution-matched update is merged into `main` and finalized as release candidate `v1.1.0-rc2`.
+- The resolution-matched update is merged into `main` and finalized as release candidate `v1.1.0-rc3`.
