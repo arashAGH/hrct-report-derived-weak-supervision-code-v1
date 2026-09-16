@@ -93,6 +93,31 @@ This repository supports research reproducibility. It is not a medical device
 and is not intended for direct clinical diagnosis, treatment, or patient
 management.
 
+
+
+## External validation reproducibility
+
+The repository includes reproducibility scripts for the external validation workflow.
+
+The external validation cohort is not redistributed with this repository. Images, reports, and private metadata must be provided locally by the user through environment-based paths.
+
+The standardized external validation workflow preserves:
+
+- 411 analytic units from 410 source cases.
+- The same 17-target ontology used by the main study dataset.
+- Report-derived weak supervision construction separated from image-only inference.
+- Local-path based execution without redistribution of private data.
+
+Included components:
+
+- External HU-preserving image preparation.
+- Three-slice 2.5D manifest generation.
+- External series selection quality control.
+- Standardized weak-label release construction.
+
+See `docs/EXTERNAL_VALIDATION.md` for the reproducibility contract and execution details.
+
+
 ## Citation
 
 Use `CITATION.cff` and cite the associated manuscript and dataset release after

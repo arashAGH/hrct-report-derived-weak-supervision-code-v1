@@ -53,3 +53,22 @@ predictions/
 build/
 dist/
 *.egg-info/
+
+# Local datasets and private external validation data
+datasets/
+data/
+final_dataset/
+external_validation/
+EV1_STANDARDIZED_RELEASE_FINAL/
+
+# Local runtime outputs
+outputs/
+checkpoints/
+weights/
+logs/
+predictions/
+
+# macOS metadata
+.DS_Store
+._*
+
